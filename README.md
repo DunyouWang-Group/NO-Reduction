@@ -1,12 +1,5 @@
 
 
-
-
-
-
-
-
-
 # NO-Reduction
 
 
